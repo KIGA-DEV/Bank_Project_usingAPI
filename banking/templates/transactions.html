@@ -1,0 +1,5 @@
+<ul>
+  {% for t in transactions %}
+    <li>{{ t.transaction_type }} - {{ t.amount }} - {{ t.timestamp }}</li>
+  {% endfor %}
+</ul>

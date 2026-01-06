@@ -1,0 +1,7 @@
+<h2>{{ account.name }}</h2>
+<p>Account: {{ account.account_number }}</p>
+<p>Balance: {{ account.balance }}</p>
+
+<a href="/deposit/">Deposit</a>
+<a href="/withdraw/">Withdraw</a>
+<a href="/transactions/{{ account.account_number }}/">Transactions</a>
